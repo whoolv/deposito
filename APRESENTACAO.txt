@@ -1,0 +1,38 @@
+DEPÓSITO MANAGER
+Sistema web de gestão de estoque para depósito e mercado
+Autora: Jordana de Oliveira (github.com/whoolv)
+
+A IDEIA
+Trabalhando com estoque, vi que muito depósito pequeno ainda controla tudo em
+caderno ou planilha solta. O Depósito Manager junta num lugar só o que o dia a
+dia pede: saber o que tem, o que está acabando, o que foi comprado e quanto
+se está gastando.
+
+O QUE O SISTEMA COMPLETO FAZ
+- Painel com gastos, produtos ativos, estoque crítico e últimas compras
+- Produtos com estoque atual, estoque mínimo, preço e categoria
+- Categorias com cores
+- Compras que atualizam o estoque sozinhas
+- Histórico de movimentações com busca
+- Curva ABC dos produtos
+- Fornecedores
+- Previsão de gastos usando o histórico e indicadores (IPCA, dólar)
+- Relatórios com gráficos
+
+O QUE ESTÁ NESTE REPOSITÓRIO
+Só a base do projeto:
+- conexão com o banco (PHP + PDO) e autenticação com sessão, CSRF e senha em bcrypt
+- tela de login
+- layout (menu lateral, estilos e scripts)
+- painel inicial
+- cadastro de produtos e categorias
+Os outros módulos ficam fora daqui, por isso alguns itens do menu não abrem.
+
+TECNOLOGIAS
+PHP 7.4+ (PDO), MySQL/MariaDB, HTML, CSS, JavaScript puro e Chart.js.
+
+COMO RODAR
+1. Coloque a pasta dentro do htdocs do XAMPP.
+2. Crie um banco MySQL chamado deposito_manager.
+3. Ajuste usuário e senha do banco em config/database.php.
+4. Abra http://localhost/deposito-manager/ no navegador.
