@@ -67,7 +67,7 @@ $title = "Dashboard";
   <meta charset="UTF-8">
   <meta name="csrf-token" content="<?= csrfToken() ?>">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dashboard — Depósito Manager</title>
+  <title>Dashboard — Depósito</title>
   <link rel="stylesheet" href="<?= BASE ?>/css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 </head>
@@ -81,7 +81,7 @@ $title = "Dashboard";
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
       <div>
-        <h1>Dashboard — Depósito Manager</h1>
+        <h1>Dashboard — Depósito</h1>
         <span>Visão geral • Análises • Previsões</span>
       </div>
     </div>
@@ -351,7 +351,7 @@ if (ctxC && catData.length) {
 </script>
 <script>
 // ============================================================
-//  DEPÓSITO MANAGER — Indicadores + Notícias em Tempo Real
+//  DEPÓSITO — Indicadores + Notícias em Tempo Real
 // ============================================================
 const BASE_URL = '<?= BASE ?>';
 let tickerIndex = 0;

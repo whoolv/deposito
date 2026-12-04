@@ -1,12 +1,12 @@
 <?php
 // ============================================================
-//  DEPÓSITO MANAGER — Configuração do Banco de Dados
+//  DEPÓSITO — Configuração do Banco de Dados
 // ============================================================
 
 define('DB_HOST', 'localhost');
 define('DB_USER', 'root');
 define('DB_PASS', '');
-define('DB_NAME', 'deposito_manager');
+define('DB_NAME', 'deposito');
 define('DB_CHARSET', 'utf8mb4');
 
 function getDB(): PDO {

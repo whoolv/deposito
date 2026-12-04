@@ -9,7 +9,6 @@ $initials = mb_strtoupper(mb_substr($u['name'], 0, 1));
     </div>
     <div class="logo-text">
       <span class="logo-title">DEPÓSITO</span>
-      <span class="logo-sub">MANAGER</span>
     </div>
   </div>
 

@@ -1,6 +1,6 @@
 <?php
 // ============================================================
-//  DEPÓSITO MANAGER — Login
+//  DEPÓSITO — Login
 // ============================================================
 require_once __DIR__ . '/bootstrap.php';
 
@@ -72,7 +72,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login — Depósito Manager</title>
+  <title>Login — Depósito</title>
   <link rel="stylesheet" href="<?= BASE ?>/css/style.css">
   <script>
     // Aplica tema antes de renderizar (sem flash)
@@ -109,7 +109,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </div>
         <div>
           <div class="login-title">DEPÓSITO</div>
-          <div class="login-sub">MANAGER</div>
         </div>
       </div>
 
@@ -160,7 +159,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </button>
       </form>
     </div>
-    <p class="version">Depósito Manager v1.0 — Sistema de Gestão de Estoque</p>
+    <p class="version">Depósito v1.0 — Sistema de Gestão de Estoque</p>
   </div>
 </div>
 <script>

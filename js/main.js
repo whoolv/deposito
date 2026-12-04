@@ -1,5 +1,5 @@
 // ============================================================
-//  DEPÓSITO MANAGER — JavaScript Principal
+//  DEPÓSITO — JavaScript Principal
 // ============================================================
 
 // ── TEMA CLARO / ESCURO (aplica antes de renderizar) ─────

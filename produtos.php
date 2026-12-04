@@ -81,7 +81,7 @@ if (isset($_GET['edit']) && is_numeric($_GET['edit'])) {
 <head>
   <meta charset="UTF-8">
   <meta name="csrf-token" content="<?= csrfToken() ?>"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Produtos — Depósito Manager</title>
+  <title>Produtos — Depósito</title>
   <link rel="stylesheet" href="<?= BASE ?>/css/style.css">
 </head>
 <body>

@@ -1,6 +1,6 @@
 <?php
 // ============================================================
-//  DEPÓSITO MANAGER — Bootstrap
+//  DEPÓSITO — Bootstrap
 // ============================================================
 
 // ── Localiza a raiz do projeto ───────────────────────────
@@ -26,7 +26,7 @@ if (!file_exists(ROOT_DIR . '/config/database.php')) {
         . "define('DB_HOST', 'localhost');\n"
         . "define('DB_USER', 'root');\n"
         . "define('DB_PASS', '');\n"
-        . "define('DB_NAME', 'deposito_manager');\n"
+        . "define('DB_NAME', 'deposito');\n"
         . "define('DB_CHARSET', 'utf8mb4');\n\n"
         . "function getDB(): PDO {\n"
         . "    static \$pdo = null;\n"
@@ -64,7 +64,7 @@ if (!file_exists(ROOT_DIR . '/config/database.php')) {
         str_replace('\\', '/', ROOT_DIR)
     ) . '/setup.php';
     die('<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8">
-    <title>Depósito Manager — Configuração</title>
+    <title>Depósito — Configuração</title>
     <style>body{font-family:system-ui;background:#0f172a;color:#f1f5f9;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0}
     .box{background:#1e293b;border-radius:14px;padding:40px;max-width:500px;text-align:center}
     h2{margin-bottom:12px}p{color:#94a3b8;line-height:1.6}

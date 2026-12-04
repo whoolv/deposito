@@ -1,4 +1,4 @@
-# Depósito Manager
+# Depósito
 
 Sistema de controle de estoque para depósito e mercado pequeno, feito em PHP e MySQL.
 
@@ -13,8 +13,8 @@ PHP (PDO), MySQL, HTML, CSS, JavaScript e Chart.js.
 ## Para rodar
 
 1. Coloque a pasta no `htdocs` do XAMPP
-2. Crie um banco chamado `deposito_manager`
+2. Crie um banco chamado `deposito`
 3. Ajuste usuário e senha em `config/database.php`
-4. Abra `http://localhost/deposito-manager/`
+4. Abra `http://localhost/deposito/`
 
 Mais detalhes no `APRESENTACAO.txt`.
